@@ -1,1 +1,10 @@
-Welcome to the vascan wiki!
+VASCAN
+
+## Table of contents
+### User documentation
+* Vascan [about](http://data.canadensys.net/vascan/about) page
+* Blog post on [canadensys.net](http://www.canadensys.net/2011/vascan-functionalities)
+
+### Technical documentation
+* Architecture (TODO)
+* Installation Guide (TODO)
