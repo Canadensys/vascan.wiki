@@ -1,7 +1,6 @@
-![Vascan layered architecture](https://raw.github.com/Canadensys/vascan/master/doc/vascan_layered_architecture.png)
-
 The architecture Vascan is a quite simple multilayered architecture. This architecture allows us to minimize the impact of a change on the entire system. It's also easier to reuse or change an entire layer.
 
+![Vascan layered architecture](https://raw.github.com/Canadensys/vascan/master/doc/vascan_layered_architecture.png)
 ## Controller
 This layer is responsible to handle http requests and to prepare http responses. The URL mapping is handle at that level.
 ## ViewResolver
@@ -9,4 +8,4 @@ The [ViewResolver](http://static.springsource.org/spring/docs/3.2.x/spring-frame
 ## Service
 The service layer contains the business logic and transaction management. 
 ## DAO
-The DAO (Data Access Object) layer is responsible to offer CRUD (Create,Retreive,Update,Delete) operations on data while hiding the details about the specific storage technology. Models with persistent storage are also kept at that level.
+The DAO (Data Access Object) layer is responsible to offer CRUD (Create,Retreive,Update,Delete) operations on data while hiding the details about the specific storage technology. Models with persistent storage are also kept at that level. This whole layer is managed in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access) project.
