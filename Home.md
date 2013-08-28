@@ -7,5 +7,5 @@ VASCAN
 
 ### Technical documentation
 * Architecture (TODO)
-* Database (wiki/database)
+* [Database documentation](wiki/database)
 * Installation Guide (TODO)
