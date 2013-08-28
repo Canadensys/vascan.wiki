@@ -14,7 +14,9 @@ Synonyms are also managed as a parent/child association in the `taxonomy` table 
 Hybrid parents are stored as a parent/child association in the `taxonhybridparent` table. The hybrid (child) normally have 2 parents but in some circumstances, 1 parent or more than 2 parents can be found.
 
 ## Lookup table
+The `lookup` table is updated when data are pushed to the public portal. This table is basically a dernomalized version of taxon and synonym data. The goal is to avoid some costly joins on multiple tables when reading the data for the public portal.
 ### Denormalization
+In the denormalization process, the higher hierarchy is built for each accepted taxon. A calculated habit is also generated to represent the hierarchy.
 ### Nested sets
-### computed status
+The lookup table also stores the [nested sets](http://www.evanpetersen.com/item/nested-sets.html) left/right values to allow fast query of tree sections.
 
