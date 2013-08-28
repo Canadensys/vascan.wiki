@@ -1,4 +1,4 @@
-All database access are managed by the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access) library.
+All database access are managed by the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access) library and scripts are available [here](https://github.com/Canadensys/canadensys-data-access/tree/master/script/vascan).
 ## Taxon
 Taxa and synonyms are stored in the `taxon` table as nomials. Taxa and synonyms are differentiate by the `statusid`.
 ## Taxonomy
