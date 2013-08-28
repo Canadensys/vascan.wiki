@@ -4,7 +4,7 @@
 Some dependencies of Vascan still need to be solved manually.
 * A [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access) library in your local maven repository
 * A Vascan database
-* A Vascan ElasticSearch index
+* A Vascan ElasticSearch index, see scripts [here](https://github.com/Canadensys/canadensys-data-access/tree/master/script/vascan)
 * A clone of [canadensys-view-includes](https://github.com/Canadensys/canadensys-view-includes) project
 
 ## Clone the VASCAN project
