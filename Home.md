@@ -6,7 +6,7 @@ VASCAN
 * Blog post on [canadensys.net](http://www.canadensys.net/2011/vascan-functionalities)
 
 ### Technical documentation
-* Architecture (TODO)
+* [Architecture](wiki/Architecture)
 * [Database documentation](wiki/Database)
 * [Installation Guide](wiki/Installation-Guide)
 * [Implementation details](wiki/Implementation-Details)
