@@ -1,4 +1,4 @@
-The architecture Vascan is a quite simple multilayered architecture. This architecture allows us to minimize the impact of a change on the entire system. It's also easier to reuse or change an entire layer.
+The Vascan architecture is a quite simple multilayered architecture. This architecture allows us to minimize the impact of a change on the entire system. It's also easier to reuse or change an entire layer.
 
 ![Vascan layered architecture](https://raw.github.com/Canadensys/vascan/master/doc/vascan_layered_architecture.png)
 ## Controller
