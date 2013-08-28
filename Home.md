@@ -1,4 +1,4 @@
-VASCAN
+Welcome to the Vascan wiki
 
 ## Table of contents
 ### User documentation
