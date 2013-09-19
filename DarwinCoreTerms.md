@@ -1,8 +1,5 @@
 Usage of DarwinCore terms within VASCAN
-##Accepted taxon
-See [Darwin Core Terms: A quick reference guide](http://rs.tdwg.org/dwc/terms/index.htm)
-
-Term used by VASCAN:
+**Terms used**
 * id	
 * modified
 * bibliographicCitation
@@ -26,6 +23,7 @@ Term used by VASCAN:
 * taxonRank
 * scientificNameAuthorship
 * taxonomicStatus
+For term definition, see [Darwin Core Terms: A quick reference guide](http://rs.tdwg.org/dwc/terms/index.htm).
 
 ##Synonym
 * [acceptedNameUsageID](http://rs.tdwg.org/dwc/terms/#acceptedNameUsageID) contains the ID of the accepted taxon.
