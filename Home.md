@@ -4,6 +4,7 @@ Welcome to the Vascan wiki
 ### User documentation
 * Vascan [about](http://data.canadensys.net/vascan/about) page
 * Blog post on [canadensys.net](http://www.canadensys.net/2011/vascan-functionalities)
+* [DarwinCore terms used](wiki/DarwinCoreTerms)
 
 ### Technical documentation
 * [Installation Guide](wiki/Installation-Guide)
