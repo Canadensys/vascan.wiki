@@ -16,5 +16,5 @@ You need to provide Vascan your configuration file named `vascan-config.properti
 
 ## Run Vascan locally
 ```
-gradle –daemon clean runLocal
+gradlew –daemon clean runLocal
 ```
