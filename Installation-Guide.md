@@ -15,6 +15,9 @@ git clone git://github.com/Canadensys/vascan.git
 ## Configuration
 You need to provide Vascan your configuration file named `vascan-config.properties` in the `config/local` folder.
 
+## Gradle
+VASCAN uses Gradle as build management tool. The build has been tested with Gradle 2.1 but we are using the Gradle Wrapper (`gradlew`) to ensure stability in build process.
+
 ## Unit tests
 ```
 gradlew clean test
