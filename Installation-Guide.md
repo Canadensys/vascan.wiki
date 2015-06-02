@@ -5,7 +5,6 @@ Some dependencies of Vascan still need to be solved manually.
 * A [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access) library in your local maven repository
  * `git clone git@github.com:Canadensys/canadensys-data-access.git`
  * `mvn install`
- * NOTE: be cautious of which git branch in canadensys-data-access you are working in. You can also have a look at the [Travis CI](https://github.com/Canadensys/vascan/blob/master/.travis.yml) file.
 * A Vascan database, see scripts [here](https://github.com/Canadensys/canadensys-data-access/tree/master/script/vascan)
 * A Vascan ElasticSearch index, see scripts [here](https://github.com/Canadensys/canadensys-data-access/tree/master/script/vascan)
 
@@ -15,6 +14,12 @@ git clone git://github.com/Canadensys/vascan.git
 ```
 ## Configuration
 You need to provide Vascan your configuration file named `vascan-config.properties` in the `config/local` folder.
+
+## Unit tests
+```
+gradlew clean test
+```
+NOTE: In case of test failure pointing to `canadensys-data-access` library, VASCAN may required a different version than the latest that was checkout by default. You can have a look at the [Travis CI](https://github.com/Canadensys/vascan/blob/master/.travis.yml) file for more informations.
 
 ## Run Vascan locally
 ```
