@@ -25,7 +25,10 @@ gradlew clean test
 NOTE: In case of test failure pointing to `canadensys-data-access` library, VASCAN may required a different version than the latest that was checkout by default. You can have a look at the [Travis CI](https://github.com/Canadensys/vascan/blob/master/.travis.yml) file for more informations.
 
 ## Integration and functional tests
-
+This will run some integration tests and some functional tests with an embedded Tomcat and a Firefox instance.
+```
+gradlew clean runIntegrationTest
+```
 
 ## Run Vascan locally
 ```
